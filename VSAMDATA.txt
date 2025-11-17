@@ -1,0 +1,20 @@
+0000000001SMITH, JOHN                  123 MAIN STREET                         NEW YORK            NY10001
+0000000002JOHNSON, MARY               456 ELM AVENUE                          LOS ANGELES         CA90001
+0000000003WILLIAMS, ROBERT            789 OAK BOULEVARD                       CHICAGO             IL60601
+0000000004BROWN, PATRICIA             321 PINE STREET                         HOUSTON             TX77001
+0000000005JONES, MICHAEL              654 MAPLE DRIVE                         PHOENIX             AZ85001
+0000000006GARCIA, LINDA               987 CEDAR LANE                          PHILADELPHIA        PA19019
+0000000007MILLER, DAVID               147 BIRCH ROAD                          SAN ANTONIO         TX78201
+0000000008DAVIS, BARBARA              258 SPRUCE AVENUE                       SAN DIEGO           CA92101
+0000000009RODRIGUEZ, WILLIAM          369 WALNUT STREET                       DALLAS              TX75201
+0000000010MARTINEZ, ELIZABETH         741 CHERRY COURT                        SAN JOSE            CA95101
+0000000011HERNANDEZ, JAMES            852 POPLAR PLACE                        AUSTIN              TX78701
+0000000012LOPEZ, JENNIFER             963 WILLOW WAY                          JACKSONVILLE        FL32099
+0000000013GONZALEZ, CHRISTOPHER       159 HICKORY HILL                        FORT WORTH          TX76101
+0000000014WILSON, JESSICA             267 ASH AVENUE                          COLUMBUS            OH43201
+0000000015ANDERSON, MATTHEW           348 DOGWOOD DRIVE                       SAN FRANCISCO       CA94101
+0000000016THOMAS, SARAH               426 MAGNOLIA STREET                     CHARLOTTE           NC28201
+0000000017TAYLOR, DANIEL              537 SYCAMORE LANE                       INDIANAPOLIS        IN46201
+0000000018MOORE, ASHLEY               648 COTTONWOOD COURT                    SEATTLE             WA98101
+0000000019JACKSON, JOSHUA             759 REDWOOD ROAD                        DENVER              CO80201
+0000000020MARTIN, AMANDA              861 BEECH BOULEVARD                     WASHINGTON          DC20001
